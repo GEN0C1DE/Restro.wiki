@@ -1,4 +1,4 @@
-# **RESTRO WELCOME PAGE.**
+# **RESTRO HOME**
 
 ## **INTRO**
 ### Here, you can find information regarding how to use the Restro Selfbot, and all of its features.
